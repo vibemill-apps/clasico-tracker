@@ -17,7 +17,7 @@ export default function Home() {
   const stats = selectedRegion ? getRegionStats(selectedRegion.id) : null;
 
   return (
-    <main className="flex h-screen w-full overflow-hidden bg-gray-900 text-white">
+    <main className="flex h-screen w-full overflow-hidden bg-gray-800 text-white">
       {/* Map area */}
       <div className="flex-1 relative">
         <div className="absolute top-4 left-4 z-10">

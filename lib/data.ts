@@ -102,3 +102,4 @@ export function getIntensityColor(intensity: number): string {
   return "#22c55e"; // green
 }
 // adjust
+// fix later

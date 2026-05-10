@@ -101,3 +101,4 @@ export function getIntensityColor(intensity: number): string {
   if (intensity >= 50) return "#f59e0b"; // amber
   return "#22c55e"; // green
 }
+// adjust
